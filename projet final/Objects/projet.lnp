@@ -1,0 +1,9 @@
+--cpu Cortex-M0
+".\objects\main.o"
+".\objects\scheduler.o"
+".\objects\tasks.o"
+".\objects\startup.o"
+--strict --scatter ".\init\mem.sct"
+--no_remove --entry reset_handler --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\projet.map" -o .\Objects\projet.axf

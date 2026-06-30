@@ -1,0 +1,15 @@
+LR_RO 0x00000000
+{
+    ER_RO 0x00000000
+    {
+        *.o (.vectors, +First)
+        .ANY (+RO)
+    }
+
+    ER_RW 0x20000000
+    {
+        .ANY (+RW)
+        .ANY (+ZI)
+        *.o (.stack)
+    }
+}
